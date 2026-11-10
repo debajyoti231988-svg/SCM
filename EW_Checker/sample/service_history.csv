@@ -1,0 +1,8 @@
+service_date,odometer_km,workshop,authorized,oil_change,major_service,items_replaced,operations_performed,deviation,deviation_justification
+2023-03-10,1500,TATA ASC,1,0,0,,1st free service,0,
+2023-07-15,7500,TATA ASC,1,0,0,,2nd free service,0,
+2024-01-15,15000,TATA ASC,1,1,0,Engine oil & oil filter;Oil filter,Oil change + periodic service,0,
+2024-07-15,22500,TATA ASC,1,0,0,,Periodic service,0,
+2025-01-15,30000,TATA ASC,1,1,0,Engine oil & oil filter,Oil change + periodic service,0,
+2025-07-15,37500,TATA ASC,1,0,0,,Periodic service,0,
+2026-01-15,45000,TATA ASC,1,1,0,Engine oil & oil filter;Brake fluid;Air filter element,Oil change + brake fluid + air filter,0,

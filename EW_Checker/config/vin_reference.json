@@ -1,0 +1,18 @@
+{
+  "note": "VIN reference tables for the decode check. WMI and model-year are standardized (ISO 3779). model_codes is manufacturer-specific and intentionally left empty — fill it from the official Tata VIN decoder if you want the VIN model code cross-checked automatically; otherwise the check reports the raw model code and asks for manual verification.",
+  "wmi": {
+    "MAT": "Tata Motors — Passenger Vehicles",
+    "MB1": "Tata Motors — Commercial",
+    "MBX": "Tata Motors — Commercial"
+  },
+  "plant_codes": {
+    "P": "Pune",
+    "S": "Sanand",
+    "G": "Sanand (G)",
+    "J": "Jamshedpur",
+    "L": "Lucknow",
+    "H": "Pune (H)",
+    "R": "Ranjangaon"
+  },
+  "model_codes": {}
+}

@@ -1,0 +1,402 @@
+{
+  "meta": {
+    "note": "Per-model periodic maintenance schedules extracted from the Owner Manuals. km/months are 'whichever occurs earlier' unless noted. null means not on a km/time interval (lamp/level based, or not stated in extract). Verify ambiguous items against the source PDF before relying on them for a decision.",
+    "key_items": [
+      "Engine oil & oil filter", "Air filter element", "Fuel filter (diesel)", "Gasoline fuel filter",
+      "Coolant", "Brake fluid", "Transaxle/gear oil", "Timing drive kit (belt/tensioner/idler)",
+      "FEAD/accessory belt", "Spark plugs (petrol)", "AC/pollen filter"
+    ]
+  },
+  "models": {
+    "nexon_ice_2022": {
+      "label": "Nexon (ICE — Petrol & Diesel)",
+      "manual": "nexon-owner-manual-2022.pdf",
+      "fuel": ["petrol", "diesel"],
+      "service_interval": { "km": 7500, "months": 6 },
+      "oil_change": { "km": 15000, "months": 12 },
+      "free_services": [
+        { "label": "1st free", "km_min": 1000, "km_max": 2000, "months": 2 },
+        { "label": "2nd free", "km_min": 7000, "km_max": 8000, "months": 6 },
+        { "label": "3rd free", "km_min": 14500, "km_max": 15500, "months": 12 }
+      ],
+      "replacements": [
+        { "item": "Engine oil & oil filter", "km": 15000, "months": 12 },
+        { "item": "Air filter element", "km": 45000, "months": 36 },
+        { "item": "Fuel filter (diesel)", "km": null, "months": 24, "fuel": ["diesel"], "note": "or based on lamp status" },
+        { "item": "Coolant", "km": 60000, "months": 36 },
+        { "item": "Brake fluid", "km": 45000, "months": 24 },
+        { "item": "Transaxle oil", "km": 75000, "months": 60 },
+        { "item": "Timing drive kit (belt/tensioner/idler)", "km": 150000, "months": 60 },
+        { "item": "Spark plugs (petrol)", "km": 30000, "months": 24, "fuel": ["petrol"] },
+        { "item": "Gasoline fuel filter", "km": 75000, "months": 72, "fuel": ["petrol"] },
+        { "item": "AC/pollen filter", "km": 15000, "months": 12 }
+      ]
+    },
+    "altroz_ice": {
+      "label": "Altroz (ICE)",
+      "manual": "altroz-bsvi-rev-08-03-05-2024.pdf",
+      "fuel": ["petrol", "diesel"],
+      "service_interval": { "km": 7500, "months": 6 },
+      "oil_change": { "km": 15000, "months": 12 },
+      "free_services": [
+        { "label": "1st free", "km_min": 1000, "km_max": 2000, "months": 2 },
+        { "label": "2nd free", "km_min": 7000, "km_max": 8000, "months": 6 },
+        { "label": "3rd free", "km_min": 14500, "km_max": 15500, "months": 12 }
+      ],
+      "replacements": [
+        { "item": "Engine oil & oil filter", "km": 15000, "months": 12 },
+        { "item": "Air filter element (diesel)", "km": 30000, "months": 24, "fuel": ["diesel"] },
+        { "item": "Air filter element (petrol)", "km": 45000, "months": 36, "fuel": ["petrol"] },
+        { "item": "Fuel filter (diesel)", "km": 45000, "months": 24, "fuel": ["diesel"] },
+        { "item": "Gasoline fuel filter", "km": 75000, "months": 72, "fuel": ["petrol"] },
+        { "item": "Coolant", "km": 60000, "months": 36 },
+        { "item": "Brake fluid", "km": 45000, "months": 24 },
+        { "item": "Transaxle oil", "km": 75000, "months": 60 },
+        { "item": "Timing drive kit (belt/tensioner/idler)", "km": 150000, "months": 60, "fuel": ["diesel"] },
+        { "item": "Spark plugs (petrol - N.A.)", "km": 45000, "months": 36, "fuel": ["petrol"] },
+        { "item": "Spark plugs (petrol - Turbo)", "km": 30000, "months": 24, "fuel": ["petrol"] },
+        { "item": "AC/pollen filter", "km": 15000, "months": 12 },
+        { "item": "DCT oil", "km": 120000, "months": 96 }
+      ]
+    },
+    "tiago_ice": {
+      "label": "Tiago (ICE — Petrol)",
+      "manual": "owners-manual-tiago-bs6-2026.pdf",
+      "fuel": ["petrol"],
+      "service_interval": { "km": 10000, "months": 12 },
+      "oil_change": { "km": 10000, "months": 12 },
+      "free_services": [
+        { "label": "1st free", "km_min": 1000, "km_max": 2000, "months": 2 },
+        { "label": "2nd free", "km_min": 4500, "km_max": 5500, "months": 6 },
+        { "label": "3rd free", "km_min": 9500, "km_max": 10500, "months": 12 }
+      ],
+      "replacements": [
+        { "item": "Engine oil & oil filter", "km": 10000, "months": 12 },
+        { "item": "Air filter element", "km": 50000, "months": 36 },
+        { "item": "Gasoline fuel filter", "km": 80000, "months": 72, "fuel": ["petrol"] },
+        { "item": "Spark plugs (petrol)", "km": 40000, "months": 36, "fuel": ["petrol"] },
+        { "item": "Coolant", "km": 60000, "months": 36 },
+        { "item": "Brake fluid", "km": 40000, "months": 24 },
+        { "item": "Transaxle oil", "km": 80000, "months": 60 }
+      ]
+    },
+    "harrier_ice_diesel": {
+      "label": "Harrier (Diesel)",
+      "manual": "harrier-bs6-owners-manual-april-2026.pdf",
+      "fuel": ["diesel"],
+      "service_interval": { "km": 7500, "months": 6 },
+      "oil_change": { "km": 15000, "months": 12 },
+      "free_services": [ { "label": "1st free", "km_min": 1500, "km_max": 1500, "months": 2 } ],
+      "replacements": [
+        { "item": "Engine oil & oil filter", "km": 15000, "months": 12 },
+        { "item": "Fuel filter cartridge", "km": 15000, "months": 12 },
+        { "item": "Air filter element", "km": 30000, "months": 36 },
+        { "item": "Engine coolant", "km": 60000, "months": 36 },
+        { "item": "Brake/clutch fluid", "km": 45000, "months": 24 },
+        { "item": "Timing drive kit", "km": 150000, "months": 60 },
+        { "item": "FEAD kit", "km": 90000, "months": 48 },
+        { "item": "AC filter (Pollen filter)", "km": 15000, "months": 12 },
+        { "item": "Combi PM2.5 filter", "km": 15000, "months": 12 }
+      ]
+    },
+    "harrier_ice_petrol": {
+      "label": "Harrier (Petrol)",
+      "manual": "harrier-gasoline-owners-manual.pdf",
+      "fuel": ["petrol"],
+      "service_interval": { "km": 7500, "months": 6 },
+      "oil_change": { "km": 15000, "months": 12 },
+      "free_services": [ { "label": "1st free", "km_min": 1500, "km_max": 1500, "months": 2 } ],
+      "replacements": [
+        { "item": "Engine oil & oil filter", "km": 15000, "months": 12 },
+        { "item": "Fuel filter cartridge", "km": 75000, "months": 72 },
+        { "item": "Air filter element", "km": 30000, "months": 36 },
+        { "item": "Engine coolant", "km": 60000, "months": 36 },
+        { "item": "Brake/clutch fluid", "km": 45000, "months": 24 },
+        { "item": "Spark plugs", "km": 30000, "months": null },
+        { "item": "AC filter (Pollen filter)/Combi PM2.5 filter", "km": 15000, "months": 12 }
+      ]
+    },
+    "safari_ice_diesel": {
+      "label": "Safari (Diesel)",
+      "manual": "safari-bsvi-owners-manual-april-2026.pdf",
+      "fuel": ["diesel"],
+      "service_interval": { "km": 7500, "months": 6 },
+      "oil_change": { "km": 15000, "months": 12 },
+      "free_services": [
+        { "label": "1st free", "km_min": 0, "km_max": 1500, "months": 2 },
+        { "label": "2nd free", "km_min": 1500, "km_max": 7500, "months": 6 },
+        { "label": "3rd free", "km_min": 7500, "km_max": 15000, "months": 12 }
+      ],
+      "replacements": [
+        { "item": "Engine oil & oil filter", "km": 15000, "months": 12 },
+        { "item": "Fuel filter (diesel)", "km": 15000, "months": 12 },
+        { "item": "Air filter element", "km": 30000, "months": 36 },
+        { "item": "Engine coolant", "km": 60000, "months": 36 },
+        { "item": "Brake fluid", "km": 45000, "months": 24 },
+        { "item": "Timing drive kit", "km": 150000, "months": 60 },
+        { "item": "FEAD kit", "km": 90000, "months": 48 },
+        { "item": "AC/pollen/cabin filter", "km": 15000, "months": 12 },
+        { "item": "Combi PM2.5 filter", "km": 15000, "months": 12 }
+      ]
+    },
+    "safari_ice_petrol": {
+      "label": "Safari (Petrol)",
+      "manual": "safari-gasoline-owners-manual.pdf",
+      "fuel": ["petrol"],
+      "service_interval": { "km": 7500, "months": 6 },
+      "oil_change": { "km": 15000, "months": 12 },
+      "free_services": [
+        { "label": "1st free", "km_min": 0, "km_max": 1500, "months": 2 },
+        { "label": "2nd free", "km_min": 1500, "km_max": 7500, "months": 6 },
+        { "label": "3rd free", "km_min": 7500, "km_max": 15000, "months": 12 }
+      ],
+      "replacements": [
+        { "item": "Engine oil & oil filter", "km": 15000, "months": 12 },
+        { "item": "Fuel filter (petrol)", "km": 75000, "months": 72 },
+        { "item": "Air filter element", "km": 15000, "months": 12 },
+        { "item": "Engine coolant", "km": 60000, "months": 36 },
+        { "item": "Brake fluid", "km": 45000, "months": 24 },
+        { "item": "Spark plugs", "km": 30000, "months": 24 },
+        { "item": "AC/pollen/cabin filter", "km": 15000, "months": 12 }
+      ]
+    },
+    "curvv_ice": {
+      "label": "Curvv (ICE — Petrol & Diesel)",
+      "manual": "curvv-owner-manual-2025.pdf",
+      "fuel": ["petrol", "diesel"],
+      "service_interval": { "km": 7500, "months": 6 },
+      "oil_change": { "km": 15000, "months": 12 },
+      "free_services": [
+        { "label": "1st free", "km_min": 1500, "km_max": 1500, "months": 2 },
+        { "label": "2nd free", "km_min": 7500, "km_max": 7500, "months": 6 }
+      ],
+      "replacements": [
+        { "item": "Engine oil & oil filter", "km": 15000, "months": 12 },
+        { "item": "Air filter element", "km": 45000, "months": 36 },
+        { "item": "Fuel filter (diesel)", "km": 45000, "months": 24, "fuel": ["diesel"] },
+        { "item": "Gasoline fuel filter", "km": 75000, "months": 72, "fuel": ["petrol"] },
+        { "item": "Engine coolant", "km": 60000, "months": 36 },
+        { "item": "Brake/clutch fluid", "km": 45000, "months": 24 },
+        { "item": "Transaxle oil", "km": null, "months": null },
+        { "item": "DCT oil & oil filter", "km": null, "months": null },
+        { "item": "Timing drive kit", "km": 150000, "months": 60 },
+        { "item": "Spark plugs (petrol)", "km": 30000, "months": null, "fuel": ["petrol"] },
+        { "item": "AC filter (pollen filter)", "km": 15000, "months": 12 },
+        { "item": "Combi PM2.5 filter", "km": 15000, "months": 12 }
+      ]
+    },
+    "curvv_ev": {
+      "label": "Curvv EV",
+      "manual": "curvv-ev-owners-manual.pdf",
+      "fuel": ["ev"],
+      "service_interval": { "km": 7500, "months": 6 },
+      "oil_change": null,
+      "free_services": [
+        { "label": "1st free", "km_min": 1500, "km_max": 1500, "months": 2 },
+        { "label": "2nd free", "km_min": 7500, "km_max": 7500, "months": 6 }
+      ],
+      "replacements": [
+        { "item": "Coolant (BCS & TCS)", "km": 60000, "months": 36 },
+        { "item": "Brake fluid", "km": 45000, "months": 24 },
+        { "item": "Reduction gearbox oil", "km": 7500, "months": 6 },
+        { "item": "AC filter (pollen filter)", "km": 15000, "months": 12 },
+        { "item": "Combi PM2.5 filter", "km": 15000, "months": 12 }
+      ]
+    },
+    "nexon_ev": {
+      "label": "Nexon EV",
+      "manual": "nexon-ev-new-owners-manual.pdf",
+      "fuel": ["ev"],
+      "service_interval": { "km": 7500, "months": 6 },
+      "oil_change": null,
+      "free_services": [],
+      "replacements": [
+        { "item": "Brake fluid", "km": 45000, "months": 24 },
+        { "item": "Coolant", "km": 60000, "months": 36 },
+        { "item": "Reduction gearbox oil", "km": 7500, "months": 6, "note": "first change 7.5k/6m" },
+        { "item": "Pollen filter", "km": null, "months": null },
+        { "item": "Combi PM2.5 filter", "km": null, "months": null }
+      ]
+    },
+    "harrier_ev": {
+      "label": "Harrier EV",
+      "manual": "harrier-ev-onwers-manual.pdf",
+      "fuel": ["ev"],
+      "service_interval": { "km": 7500, "months": 6 },
+      "oil_change": null,
+      "free_services": [],
+      "replacements": [
+        { "item": "Brake fluid", "km": 45000, "months": 24 },
+        { "item": "Coolant", "km": 60000, "months": 36 },
+        { "item": "Transaxle oil (front e-drive)", "km": 7500, "months": 6, "note": "first change 7.5k/6m" },
+        { "item": "Pollen filter", "km": null, "months": null },
+        { "item": "Combi PM2.5 filter", "km": null, "months": null }
+      ]
+    },
+    "sierra_ev": {
+      "label": "Sierra EV",
+      "manual": "sierra-ev.pdf",
+      "fuel": ["ev"],
+      "service_interval": { "km": 10000, "months": 12 },
+      "oil_change": null,
+      "free_services": [],
+      "replacements": [
+        { "item": "Brake fluid", "km": 40000, "months": 24 },
+        { "item": "Coolant", "km": 60000, "months": 36 },
+        { "item": "Transaxle oil (front e-drive)", "km": 7500, "months": 6, "note": "first change 7.5k/6m" },
+        { "item": "Pollen filter", "km": null, "months": null },
+        { "item": "Combi PM2.5 filter", "km": null, "months": null }
+      ]
+    },
+    "zest_ice": {
+      "label": "Zest (ICE)",
+      "manual": "zest-owner-manual.pdf",
+      "fuel": ["petrol", "diesel"],
+      "service_interval": { "km": 15000, "months": 12 },
+      "oil_change": { "km": 15000, "months": 12 },
+      "free_services": [
+        { "label": "1st free", "km_min": 4500, "km_max": 5500, "months": 3 },
+        { "label": "2nd free", "km_min": 14500, "km_max": 15500, "months": 12 },
+        { "label": "3rd free", "km_min": 29500, "km_max": 30500, "months": 24 }
+      ],
+      "replacements": [
+        { "item": "Engine oil & oil filter", "km": 15000, "months": 12 },
+        { "item": "Air filter element", "km": 45000, "months": null },
+        { "item": "Fuel filter (diesel)", "km": 15000, "months": null, "fuel": ["diesel"] },
+        { "item": "Fuel filter (petrol)", "km": 30000, "months": null, "fuel": ["petrol"] },
+        { "item": "Coolant", "km": 60000, "months": 24 },
+        { "item": "Brake fluid", "km": 45000, "months": 24 },
+        { "item": "Transaxle/gear oil", "km": 15000, "months": null, "fuel": ["petrol"] },
+        { "item": "Timing chain", "km": 60000, "months": null, "fuel": ["diesel"] },
+        { "item": "Timing belt", "km": 105000, "months": 60, "fuel": ["petrol"] },
+        { "item": "Accessory drive belt", "km": 60000, "months": null, "fuel": ["petrol"] },
+        { "item": "Spark plugs", "km": 30000, "months": null, "fuel": ["petrol"] }
+      ]
+    },
+    "bolt_ice": {
+      "label": "Bolt (ICE)",
+      "manual": "bolt-owner-manual.pdf",
+      "fuel": ["petrol", "diesel"],
+      "service_interval": { "km": 15000, "months": 12 },
+      "oil_change": { "km": 15000, "months": 12 },
+      "free_services": [
+        { "label": "1st free", "km_min": 4500, "km_max": 5500, "months": 3 },
+        { "label": "2nd free", "km_min": 14500, "km_max": 15500, "months": 12 },
+        { "label": "3rd free", "km_min": 29500, "km_max": 30500, "months": 24 }
+      ],
+      "replacements": [
+        { "item": "Engine oil & oil filter", "km": 15000, "months": 12 },
+        { "item": "Air filter element", "km": 45000, "months": null },
+        { "item": "Fuel filter (diesel)", "km": 15000, "months": null, "fuel": ["diesel"] },
+        { "item": "Fuel filter (petrol)", "km": 30000, "months": null, "fuel": ["petrol"] },
+        { "item": "Coolant", "km": 60000, "months": 24 },
+        { "item": "Brake fluid", "km": 45000, "months": 24 },
+        { "item": "Transaxle/gear oil", "km": 15000, "months": null, "fuel": ["petrol"] },
+        { "item": "Timing chain", "km": 60000, "months": null, "fuel": ["diesel"] },
+        { "item": "Timing belt", "km": 105000, "months": 60, "fuel": ["petrol"] },
+        { "item": "Accessory drive belt", "km": 60000, "months": null, "fuel": ["petrol"] },
+        { "item": "Spark plugs", "km": 30000, "months": null, "fuel": ["petrol"] },
+        { "item": "Exhaust rubber hanger", "km": 30000, "months": null }
+      ]
+    },
+    "punch_ice": {
+      "label": "Punch (ICE — Petrol)",
+      "manual": "punch-bsvi-09-09-21.pdf",
+      "fuel": ["petrol"],
+      "service_interval": { "km": 7500, "months": 6 },
+      "oil_change": { "km": 15000, "months": 12 },
+      "free_services": [],
+      "replacements": [
+        { "item": "Engine oil & oil filter", "km": 15000, "months": 12 },
+        { "item": "Air filter element", "km": 45000, "months": 36 },
+        { "item": "Gasoline fuel filter", "km": 75000, "months": 60 },
+        { "item": "Spark plugs (petrol - NA)", "km": 45000, "months": 36 },
+        { "item": "Coolant", "km": 60000, "months": 36 },
+        { "item": "Brake fluid", "km": 45000, "months": 24 },
+        { "item": "Transaxle oil", "km": 75000, "months": 60 }
+      ]
+    },
+    "punch_ev": {
+      "label": "Punch EV",
+      "manual": "punch-ev-mce-rev00-07-04-26.pdf",
+      "fuel": ["ev"],
+      "service_interval": { "km": 7500, "months": 6 },
+      "oil_change": null,
+      "free_services": [],
+      "replacements": [
+        { "item": "Coolant (BCS & TCS)", "km": 60000, "months": 36 },
+        { "item": "Brake fluid", "km": 45000, "months": 24 },
+        { "item": "Reduction gearbox oil", "km": 7500, "months": 6, "note": "first change 7.5k/6m" },
+        { "item": "Pollen filter", "km": 15000, "months": 12 },
+        { "item": "Combi PM2.5 filter", "km": 15000, "months": 12 }
+      ]
+    },
+    "aeris_ice": {
+      "label": "Aeris (Petrol/CNG)",
+      "manual": "aeris-owners-manual.pdf",
+      "fuel": ["petrol", "cng"],
+      "service_interval": { "km": 10000, "months": 12 },
+      "oil_change": { "km": 10000, "months": 12 },
+      "free_services": [],
+      "replacements": [
+        { "item": "Engine oil & oil filter", "km": 10000, "months": 12 },
+        { "item": "Air filter element", "km": 50000, "months": 36 },
+        { "item": "Fuel filter (FDM)", "km": 80000, "months": 72 },
+        { "item": "Spark plugs (petrol)", "km": 40000, "months": 36 },
+        { "item": "Engine coolant", "km": 60000, "months": 36 },
+        { "item": "Transaxle oil", "km": 80000, "months": 60 },
+        { "item": "Brake/clutch fluid", "km": 40000, "months": 24 }
+      ]
+    },
+    "tigor_ice": {
+      "label": "Tigor (ICE — Petrol)",
+      "manual": "tigor-owners-manual-2025.pdf",
+      "fuel": ["petrol"],
+      "service_interval": { "km": 7500, "months": 6 },
+      "oil_change": { "km": 15000, "months": 12 },
+      "free_services": [],
+      "replacements": [
+        { "item": "Engine oil & oil filter", "km": 15000, "months": 12 },
+        { "item": "Air filter element", "km": 30000, "months": 24, "note": "marker-derived" },
+        { "item": "Fuel filter (FDM)", "km": 75000, "months": 72 },
+        { "item": "Spark plugs (petrol)", "km": 30000, "months": 24, "note": "marker-derived" },
+        { "item": "Engine coolant", "km": 60000, "months": 36 },
+        { "item": "Transaxle oil", "km": 75000, "months": 60 },
+        { "item": "Brake/clutch fluid", "km": 45000, "months": 24 }
+      ]
+    },
+    "tigor_ev": {
+      "label": "Tigor EV",
+      "manual": "tigor-owners-manual.pdf",
+      "fuel": ["ev"],
+      "service_interval": { "km": 7500, "months": 6 },
+      "oil_change": null,
+      "free_services": [],
+      "replacements": [
+        { "item": "Coolant (BCS & TCS)", "km": 60000, "months": 48 },
+        { "item": "Brake fluid", "km": 45000, "months": 36 },
+        { "item": "Reduction gearbox oil", "km": 30000, "months": 24, "note": "first change 7.5k/6m" },
+        { "item": "Pollen filter", "km": 15000, "months": 12 }
+      ]
+    },
+    "tiago_ev": {
+      "label": "Tiago EV",
+      "manual": "tiago-ev-mce-2.pdf",
+      "fuel": ["ev"],
+      "service_interval": { "km": 10000, "months": 12 },
+      "oil_change": null,
+      "free_services": [
+        { "label": "1st free", "km_min": 1500, "km_max": 1500, "months": 2 },
+        { "label": "2nd free", "km_min": 5000, "km_max": 5000, "months": 6 },
+        { "label": "3rd free", "km_min": 10000, "km_max": 10000, "months": 12 }
+      ],
+      "replacements": [
+        { "item": "Coolant (BCS & TCS)", "km": 60000, "months": 36 },
+        { "item": "Brake fluid", "km": 40000, "months": 24 },
+        { "item": "E-drive oil", "km": 5000, "months": 6, "note": "first change 5k/6m" },
+        { "item": "Pollen filter", "km": 10000, "months": 12 },
+        { "item": "Combi PM2.5 filter", "km": 10000, "months": 12 }
+      ]
+    }
+  }
+}

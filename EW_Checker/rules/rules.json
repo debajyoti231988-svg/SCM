@@ -1,0 +1,373 @@
+{
+  "meta": {
+    "title": "Tata Motors EW Claim — Point-wise Check Rules (Measures & Reasoning)",
+    "sources": [
+      "SU978DZ - Revised Claim Approval Matrix & Guidelines (12 Oct 2026)",
+      "extended-warranty-terms-and-conditions-new.pdf",
+      "TPEM EW Rates & Coverage_Personal Segment.pdf",
+      "Owner Manuals (per-model service schedules)"
+    ],
+    "verdicts": {
+      "PASS": "Requirement satisfied; reason recorded.",
+      "FAIL": "Requirement violated; claim not recommendable without correction.",
+      "REVIEW": "Deviation/condition present; requires approval authority decision (matrix / SHQ).",
+      "MISSING": "Required input/document absent; cannot be verified.",
+      "N_A": "Not applicable to this claim; reason recorded."
+    }
+  },
+  "rules": [
+    {
+      "id": "A1",
+      "section": "A. Mandatory Documents for EW Pre-Approval",
+      "source": "SU978DZ Annexure (A)",
+      "check": "Detailed DIR covering Nature of Defect and Cause of Failure",
+      "type": "document",
+      "measure": "A DIR is attached AND it states (i) Nature of Defect and (ii) Cause of Failure.",
+      "verdict": {
+        "PASS": "DIR present with both nature-of-defect and cause-of-failure filled.",
+        "MISSING": "DIR absent, or present but missing nature-of-defect / cause-of-failure.",
+        "N_A": "Not applicable."
+      },
+      "reason_template": "DIR {status}: nature of defect = {nature_defect}, cause of failure = {cause_of_failure}."
+    },
+    {
+      "id": "A2",
+      "section": "A. Mandatory Documents for EW Pre-Approval",
+      "source": "SU978DZ Annexure (A)",
+      "check": "GPS-enabled photographs — front & rear of vehicle ~5 m incl. registration plate",
+      "type": "document",
+      "measure": "GPS-tagged photos of front and rear (~5 m) with visible registration plate are attached.",
+      "verdict": {
+        "PASS": "Both front and rear ~5 m GPS photos with registration plate present.",
+        "MISSING": "Front/rear GPS photo(s) missing or registration plate not visible."
+      },
+      "reason_template": "Photos: front={front_photo}, rear={rear_photo}, reg plate visible={reg_visible}, GPS-tagged={gps_tagged}."
+    },
+    {
+      "id": "A3",
+      "section": "A. Mandatory Documents for EW Pre-Approval",
+      "source": "SU978DZ Annexure (A)",
+      "check": "GPS-enabled photograph of chassis imprint and odometer reading",
+      "type": "document",
+      "measure": "GPS-tagged photos of chassis imprint AND odometer reading attached.",
+      "verdict": {
+        "PASS": "Chassis imprint and odometer photos present.",
+        "MISSING": "Chassis imprint / odometer photo missing."
+      },
+      "reason_template": "Chassis photo={chassis_photo}, odometer photo={odometer_photo}, odometer reading={odometer_km} km."
+    },
+    {
+      "id": "A4",
+      "section": "A. Mandatory Documents for EW Pre-Approval",
+      "source": "SU978DZ Annexure (A)",
+      "check": "Failed part photo highlighting affected area + batch code",
+      "type": "document",
+      "measure": "GPS-tagged photo of failed part with affected area highlighted and batch code captured.",
+      "verdict": {
+        "PASS": "Failed-part photo with affected area + batch code present.",
+        "MISSING": "Failed-part photo / affected-area highlight / batch code missing."
+      },
+      "reason_template": "Failed-part photo={failed_part_photo}, affected area highlighted={area_highlighted}, batch code={batch_code}."
+    },
+    {
+      "id": "A5",
+      "section": "A. Mandatory Documents for EW Pre-Approval",
+      "source": "SU978DZ Annexure (A)",
+      "check": "Video evidence wherever applicable (noise, leakage, etc.)",
+      "type": "document",
+      "measure": "Video attached when the failure is noise/leakage/motion type; otherwise N/A.",
+      "verdict": {
+        "PASS": "Video attached and adequate for the failure type.",
+        "MISSING": "Video required for this failure type (noise/leakage) but absent.",
+        "N_A": "Failure type does not require video evidence."
+      },
+      "reason_template": "Failure type={failure_type}; video {video_status}."
+    },
+    {
+      "id": "A6",
+      "section": "A. Mandatory Documents for EW Pre-Approval",
+      "source": "SU978DZ Annexure (A)",
+      "check": "Complete Service History with deviations clearly highlighted",
+      "type": "document",
+      "measure": "Full service history attached and any deviations are explicitly marked.",
+      "verdict": {
+        "PASS": "Service history attached; deviations highlighted.",
+        "MISSING": "Service history absent or deviations not highlighted."
+      },
+      "reason_template": "Service history={history_attached}; deviations highlighted={deviations_highlighted}."
+    },
+    {
+      "id": "A7",
+      "section": "A. Mandatory Documents for EW Pre-Approval",
+      "source": "SU978DZ Annexure (A)",
+      "check": "THD report (mandatory for technical issues and complex failures)",
+      "type": "document",
+      "measure": "THD report attached when failure is technical/complex; otherwise N/A.",
+      "verdict": {
+        "PASS": "THD report present for technical/complex failure.",
+        "MISSING": "THD report required (technical/complex) but absent.",
+        "N_A": "Non-technical / simple failure; THD not mandated."
+      },
+      "reason_template": "Failure category={failure_category}; THD report {thd_status}."
+    },
+    {
+      "id": "A8",
+      "section": "A. Mandatory Documents for EW Pre-Approval",
+      "source": "SU978DZ Annexure (A)",
+      "check": "Detailed estimate with separate Part Number/Description and Job Code/Description",
+      "type": "document",
+      "measure": "Estimate lists each part (number + description) and each job (code + description).",
+      "verdict": {
+        "PASS": "Estimate has separate part numbers/descriptions and job codes/descriptions.",
+        "MISSING": "Estimate missing or lacks part/job level detail."
+      },
+      "reason_template": "Estimate={estimate_present}; part-level detail={part_detail}, job-level detail={job_detail}."
+    },
+    {
+      "id": "A9",
+      "section": "A. Mandatory Documents for EW Pre-Approval",
+      "source": "SU978DZ Annexure (A)",
+      "check": "Vendor inspection report and repair quotation wherever applicable",
+      "type": "document",
+      "measure": "If an external vendor is involved, inspection report + quotation attached; else N/A.",
+      "verdict": {
+        "PASS": "Vendor inspection report + quotation present.",
+        "MISSING": "Vendor involved but inspection report / quotation missing.",
+        "N_A": "No external vendor involved."
+      },
+      "reason_template": "External vendor={vendor_involved}; report={vendor_report}, quotation={vendor_quote}."
+    },
+    {
+      "id": "A10",
+      "section": "A. Mandatory Documents for EW Pre-Approval",
+      "source": "SU978DZ Annexure (A)",
+      "check": "Vendor GST Invoice in case of repair",
+      "type": "document",
+      "measure": "If repair was done by a vendor, GST invoice attached; else N/A.",
+      "verdict": {
+        "PASS": "Vendor GST invoice present.",
+        "MISSING": "Vendor repair but GST invoice missing.",
+        "N_A": "No external vendor repair."
+      },
+      "reason_template": "Vendor repair={vendor_repair}; GST invoice {gst_invoice}."
+    },
+    {
+      "id": "A11",
+      "section": "A. Mandatory Documents for EW Pre-Approval",
+      "source": "SU978DZ Annexure (A)",
+      "check": "Scrapping of replaced parts + GPS images of scrapped parts uploaded",
+      "type": "document",
+      "measure": "Replaced parts scrapped (mandatory) and GPS-tagged scrapped-part images uploaded.",
+      "verdict": {
+        "PASS": "Scrap done and GPS images of scrapped parts uploaded.",
+        "MISSING": "Scrap / scrapped-part images missing."
+      },
+      "reason_template": "Scrap done={scrap_done}; scrapped-part GPS images={scrap_images}."
+    },
+    {
+      "id": "B1",
+      "section": "B. EW Claim Eligibility & Pre-Approval Conditions",
+      "source": "SU978DZ Annexure (B) + EW T&C 2A/2D",
+      "check": "Vehicle within EW coverage period (age & km) and failure covered under EW T&C",
+      "type": "eligibility",
+      "measure": "claim_date within [ew_start, ew_end] AND claim_odometer <= ew_km_cap AND failed part is in Parts-Covered (not in Parts-Not-Covered / exclusions).",
+      "verdict": {
+        "PASS": "In coverage window (age & km) and failed part is covered.",
+        "FAIL": "Out of coverage window, km cap exceeded, or failed part excluded.",
+        "REVIEW": "Coverage ambiguous (e.g. part has km sub-cap like 50k/100k)."
+      },
+      "reason_template": "EW window={ew_start}..{ew_end}; claim date={claim_date}; km={claim_km}/{ew_km_cap}; part '{failed_part}' => {coverage}."
+    },
+    {
+      "id": "B2",
+      "section": "B. EW Claim Eligibility & Pre-Approval Conditions",
+      "source": "SU978DZ Annexure (B) + EW T&C 2A",
+      "check": "All scheduled services carried out at a Tata Motors Authorized Workshop per schedule",
+      "type": "eligibility",
+      "measure": "For every scheduled service interval due on/before the claim point, a matching service record exists AND workshop is authorized.",
+      "verdict": {
+        "PASS": "Every due service has an authorized-workshop record within tolerance.",
+        "FAIL": "A due service is missing or done at a non-authorized workshop.",
+        "REVIEW": "Service present but with a deviation to be justified."
+      },
+      "reason_template": "Scheduled services due by {claim_point}: {due_list}; performed={performed_list}; missing={missing_list}; non-authorized={unauth_list}."
+    },
+    {
+      "id": "B3",
+      "section": "B. EW Claim Eligibility & Pre-Approval Conditions",
+      "source": "SU978DZ Annexure (B) + EW T&C 2A",
+      "check": "Oil change service deviation ≤ 1 month or 1,000 km from defined interval",
+      "type": "eligibility",
+      "measure": "For each oil-change due point: delta_days = |actual_date - due_date|; delta_km = |actual_km - due_km|. Violation if delta_days > 30 OR delta_km > 1000.",
+      "verdict": {
+        "PASS": "All oil-change services within 30 days / 1000 km.",
+        "FAIL": "An oil-change deviation exceeds 30 days or 1000 km.",
+        "REVIEW": "Deviation present but within the 1mo/1000km .. 3mo/3000km band."
+      },
+      "reason_template": "Oil change due {due} ({interval}); performed {actual} => Δdays={delta_days}, Δkm={delta_km}; instances={dev_count}."
+    },
+    {
+      "id": "B4",
+      "section": "B. EW Claim Eligibility & Pre-Approval Conditions",
+      "source": "SU978DZ Annexure (B) + EW T&C 2A/3",
+      "check": "Scheduled replacement of filters/fluids/lubricants/coolants/oils/timing belts/kits/FEAD kits/other maintenance items",
+      "type": "eligibility",
+      "measure": "Every scheduled consumable/kit replacement due by the claim point has a performed record (within tolerance).",
+      "verdict": {
+        "PASS": "All due consumables/kits replaced per schedule.",
+        "FAIL": "A due consumable/kit replacement was missed.",
+        "REVIEW": "Missed/delayed item present; apply deviation rules (C)."
+      },
+      "reason_template": "Due items: {due_items}; replaced={replaced_items}; missed={missed_items}."
+    },
+    {
+      "id": "B5",
+      "section": "B. EW Claim Eligibility & Pre-Approval Conditions",
+      "source": "SU978DZ Annexure (B)",
+      "check": "Any service/maintenance deviation clearly recorded & justified by the Recommender",
+      "type": "eligibility",
+      "measure": "For every detected deviation, a justification note by the Recommender exists.",
+      "verdict": {
+        "PASS": "All deviations have a recorded justification.",
+        "FAIL": "Deviation detected but no justification recorded.",
+        "N_A": "No deviations detected."
+      },
+      "reason_template": "Deviations found={dev_count}; justified={justified_count}; unjustified={unjustified_list}."
+    },
+    {
+      "id": "C1",
+      "section": "C. Deviation Approval Guidelines",
+      "source": "SU978DZ Annexure (C)",
+      "check": "Deviation with no direct bearing on the failed component — case-to-case per EW Approval Matrix",
+      "type": "deviation",
+      "measure": "Classify each deviation as related/unrelated to the failed component; unrelated deviations route to matrix (case-to-case).",
+      "verdict": {
+        "PASS": "Deviation unrelated to failure; within matrix discretion.",
+        "REVIEW": "Route to EW Approval Matrix for case-to-case decision."
+      },
+      "reason_template": "Deviation item={item}; bearing on '{failed_part}'={bearing}; routing={routing}."
+    },
+    {
+      "id": "C2",
+      "section": "C. Deviation Approval Guidelines",
+      "source": "SU978DZ Annexure (C) + SU978DZ Note 1",
+      "check": "Missed/delayed replacement directly related to failure, deviation > 3 months or 3,000 km (whichever higher) => mandatory SHQ approval",
+      "type": "deviation",
+      "measure": "If a related item's deviation exceeds max(90 days, 3000 km) => mandatory SHQ approval flag.",
+      "verdict": {
+        "PASS": "No related deviation beyond 3mo/3000km.",
+        "REVIEW": "Related deviation within 3mo/3000km => matrix approval.",
+        "FAIL": "Related deviation > 3mo/3000km => mandatory SHQ approval required."
+      },
+      "reason_template": "Item={item}; related={related}; Δdays={delta_days}, Δkm={delta_km} => {shq}."
+    },
+    {
+      "id": "C3",
+      "section": "C. Deviation Approval Guidelines",
+      "source": "SU978DZ Annexure (C)",
+      "check": "Service interval deviation between 1mo/1,000km and 3mo/3,000km — per applicable approval authority & matrix",
+      "type": "deviation",
+      "measure": "Deviations in the 30..90 days / 1000..3000 km band route to the applicable approval authority/matrix.",
+      "verdict": {
+        "PASS": "No deviation in this band.",
+        "REVIEW": "Deviation in band; route per approval matrix."
+      },
+      "reason_template": "Band deviations: {band_items}."
+    },
+    {
+      "id": "C4",
+      "section": "C. Deviation Approval Guidelines",
+      "source": "SU978DZ Annexure (C)",
+      "check": "Maximum service interval deviations ≤ 2 instances during EW validity period",
+      "type": "deviation",
+      "measure": "Count distinct deviation instances across EW validity; must be ≤ 2.",
+      "verdict": {
+        "PASS": "Deviation instances ≤ 2.",
+        "FAIL": "More than 2 deviation instances."
+      },
+      "reason_template": "Deviation instances={dev_count} (limit 2)."
+    },
+    {
+      "id": "D1",
+      "section": "D. Claim Audit & Compliance",
+      "source": "SU978DZ Annexure (D)",
+      "check": "All EW claims supported by complete, accurate and authentic documentation",
+      "type": "audit",
+      "measure": "Aggregate of Annexure A completeness and no authenticity flags; any missing document => incomplete.",
+      "verdict": {
+        "PASS": "Documentation complete & authentic.",
+        "FAIL": "Incomplete/inadequate documentation.",
+        "REVIEW": "Pending verification of authenticity."
+      },
+      "reason_template": "Docs complete={docs_complete}; missing={missing_docs}; authenticity flags={auth_flags}."
+    },
+    {
+      "id": "D2",
+      "section": "D. Claim Audit & Compliance",
+      "source": "SU978DZ Annexure (D) + SU978DZ Note 2",
+      "check": "Mismatch / missing document / discrepancy / misrepresentation / malpractice => debit action",
+      "type": "audit",
+      "measure": "Any mismatch, missing attachment, discrepancy or malpractice flag triggers debit/recovery flag.",
+      "verdict": {
+        "PASS": "No discrepancies / malpractice.",
+        "FAIL": "Discrepancy or malpractice detected => debit & recovery flag."
+      },
+      "reason_template": "Discrepancies={discrepancies}; malpractice={malpractice}; debit action={debit}."
+    },
+    {
+      "id": "D3",
+      "section": "D. Claim Audit & Compliance",
+      "source": "SU978DZ Annexure (D)",
+      "check": "Dealer maintains & produces all supporting documents incl. scrap report",
+      "type": "audit",
+      "measure": "Dealer retains full documentation set incl. scrap report (whenever applicable) for audit.",
+      "verdict": {
+        "PASS": "Full document set retained incl. scrap report.",
+        "FAIL": "Document set incomplete for audit (incl. scrap report)."
+      },
+      "reason_template": "Retained set complete={retained}; scrap report={scrap_report}."
+    },
+    {
+      "id": "M1",
+      "section": "Revised EW Claim Approval Matrix",
+      "source": "SU978DZ",
+      "check": "Approver assigned per claim amount & deviation (SHQ triggers)",
+      "type": "approval",
+      "measure": "amount <= 5000 => WCM initiates / SM-GM approves; > 5000 => SM-GM initiates / CCM-ACCM approves. SHQ approval mandatory for the three deviation categories.",
+      "verdict": {
+        "PASS": "Approver assigned correctly; no SHQ trigger.",
+        "REVIEW": "SHQ approval required (deviation category).",
+        "FAIL": "Approver mismatch with amount band."
+      },
+      "reason_template": "Amount={amount}; band={band} => initiator={initiator}, approver={approver}; SHQ required={shq}."
+    },
+    {
+      "id": "V1",
+      "section": "V. Vehicle Identification (VIN)",
+      "source": "SU978DZ Annexure A3/D + ISO 3779",
+      "check": "VIN present, valid 17-char format and check digit",
+      "type": "identity",
+      "measure": "VIN supplied AND length==17 AND valid charset (no I/O/Q) AND check digit (position 9) validates where applicable.",
+      "verdict": {
+        "PASS": "VIN format valid; check digit OK.",
+        "FAIL": "VIN missing / wrong length / invalid characters / check-digit mismatch.",
+        "REVIEW": "Position 9 is 0/X (not a computed check digit) — verify manually."
+      },
+      "reason_template": "VIN={vin}; manufacturer={manufacturer}; model year={model_year}; check digit {cd}."
+    },
+    {
+      "id": "V2",
+      "section": "V. Vehicle Identification (VIN)",
+      "source": "SU978DZ Annexure A3/D + ISO 3779",
+      "check": "VIN decodes consistently with the claim (manufacturer, model year, model)",
+      "type": "identity",
+      "measure": "WMI == Tata; |VIN model year - delivery year| <= 1; VIN model code matches claimed model (if configured).",
+      "verdict": {
+        "PASS": "Manufacturer=Tata, model year consistent with delivery year, model code matches.",
+        "FAIL": "Manufacturer not Tata, or model-year vs delivery-year mismatch > 1 year, or model code mismatch.",
+        "REVIEW": "Model-code mapping not configured — verify model code manually."
+      },
+      "reason_template": "WMI={wmi} ({manufacturer}); VIN MY={model_year} vs delivery {delivery_year}; model code {model_code}."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "note": "Keyword reference for B1 part-coverage check, derived from EW T&C section 10 (a)/(b) and TPEM Annexure 3. Refine keyword lists as needed. Matching is case-insensitive substring."
+  },
+  "km_sub_caps": {
+    "50000": [
+      "clutch", "clutch cable", "master cylinder", "slave cylinder", "clutch hp pipe",
+      "adas", "360 camera", "parking sensor", "radar", "rear view camera", "reverse sensor",
+      "motorized orvm", "gearshift cable", "brake disc", "brake drum", "brake caliper",
+      "suspension bush", "shock absorber", "strut", "control arm", "wishbone", "spring"
+    ],
+    "100000": [
+      "brake caliper", "brake disc", "brake drum"
+    ]
+  },
+  "covered_keywords": [
+    "turbocharger", "turbo", "cylinder head", "gasket", "oil pump", "crankshaft", "bearing",
+    "timing gear", "timing chain", "camshaft", "cam follower", "valve", "valve gear", "piston",
+    "piston ring", "connecting rod", "gudgeon pin", "manifold", "cylinder bore", "liner",
+    "waste gate", "intercooler", "egr", "cam box", "tensioner", "flywheel", "glow plug",
+    "mount", "clutch", "master cylinder", "slave cylinder", "scr", "dpf", "def", "egr valve",
+    "lambda", "o2 sensor", "nox", "exhaust temperature sensor", "throttle", "oil separator",
+    "fuel injection pump", "injector", "fuel rail", "tank sender", "pressure regulator",
+    "radiator", "fan motor", "water pump", "thermostat", "oil cooler", "expansion tank",
+    "ignition coil", "immobilizer", "lock set", "start/stop switch", "peps", "cng", "regulator",
+    "crank sensor", "cam sensor", "air mass", "vehicle speed sensor", "knock sensor",
+    "coolant temperature sensor", "position sensor", "rail pressure", "tmap", "accelerator pedal",
+    "ems ecu", "airbag", "srs", "clock spring", "tcu", "bcm", "esp", "abs", "ipc", "dcu",
+    "starter motor", "alternator", "wiper motor", "washer pump", "window winder", "ambient temp",
+    "rain light sensor", "door latch", "instrument cluster", "combination switch", "compressor",
+    "condenser", "evaporator", "thermal expansion", "thermistor", "blower", "heater unit",
+    "pressure switch", "fatc", "hvac", "transmission", "amt", "dca", "gearbox", "gear",
+    "synchronizer", "selector fork", "drive shaft", "crown wheel", "pinion", "differential",
+    "transfer case", "epas", "steering column", "steering rack", "power steering", "abs ecu",
+    "modulator", "wheel speed sensor", "brake booster", "brake pedal", "pdcc", "charging inlet",
+    "power distribution unit", "dc-dc", "dc dc", "on-board charger", "obc", "vecu", "pdu",
+    "traction motor", "e-drive motor", "inverter", "charging"
+  ],
+  "excluded_keywords": [
+    "battery", "tyre", "tire", "tube", "windshield", "glass", "paint", "trim", "decorative",
+    "decal", "body panel", "upholstery", "carpet", "seat cover", "bumper", "grille", "door hinge",
+    "fender", "moulding", "cladding", "emblem", "weather strip", "wheel", "wiring harness",
+    "bulb", "fuse", "relay", "socket", "horn", "head lamp", "tail lamp", "wireless charger",
+    "tpms", "sunroof", "air purifier", "e-call", "key", "wiper blade", "wiper linkage", "bush",
+    "pipe", "tube", "hose", "seal", "gasket", "washer", "bracket", "sealant", "timing cover",
+    "cylinder head cover", "timing kit", "fead kit", "spark plug", "engine oil", "coolant",
+    "oil filter", "air filter", "drain plug", "oil seal", "fastener", "bolt", "exhaust pipe",
+    "muffler", "catalytic converter", "fuel filter", "fuel tank cap", "ht cable", "head unit",
+    "music system", "infotainment", "speaker", "amplifier", "paddle shifter", "gear oil",
+    "twist beam", "steering wheel", "brake pad", "brake liner", "brake shoe", "brake fluid",
+    "ac pipe", "ac gas", "compressor oil", "wiring", "hv battery", "dead axle", "charging cable",
+    "gun", "clutch plate", "pressure plate", "release bearing"
+  ]
+}

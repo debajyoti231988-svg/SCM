@@ -1,0 +1,9 @@
+# Monthly product technical updates
+
+Search the authorized monthly Tata product technical updates library.
+
+Search by customer symptom and workshop terminology, including synonyms, DTC, part number or aggregate. Try model/variant and technical synonyms separately if a combined query misses. Search across months and locations: a field case from one dealer can suggest a useful check at another. Check the applicable car/UV/EV, powertrain, production/VIN or part revision, regional conditions and issue dates inside the original documents. Review relevant later revisions and operational circulars. Filename sequence and timestamps alone do not establish precedence.
+
+Open the original page and adjacent pages for prerequisites, diagrams, applicability, symptoms, prescribed checks, measured thresholds, remedy and referenced SI/WI. PDF image-only content and text in slide graphics may be absent from search. For sparse text, inspect the original visually, including the issue agenda. If local sources are missing, unreadable or inconclusive, search the connected Drive collections and relevant Gmail attachments. Report meaningful gaps instead of treating an empty search as a technical finding.
+
+For an inspection, record the matching conditions, next prescribed test, expected evidence and result still required. Separate the bulletin's field observation from this workshop's verified findings. Use the relevant bulletin title/issue, date and page in a technical email when it supports the recommendation; label pending checks as pending. Verify warranty coverage and authorization from the applicable policy, vehicle record and approval correspondence. A technical match alone cannot establish cause, claim approval or eligibility. Apply document confidentiality to the recipient: summarize appropriate findings for customers; retain internal technical material within its authorized audience.
