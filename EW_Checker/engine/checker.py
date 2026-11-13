@@ -414,10 +414,12 @@ class Checker:
         model = claim.get("model")
         model_verified = False
         if ref and model and ref.get(model):
-            if d["model_char"] in ref[model]:
+            codes = ref[model]
+            got = d["model_code"]  # positions 4-8 (full VDS)
+            if got in codes or d["model_char"] in codes:
                 model_verified = True
             else:
-                issues.append(f"VIN model code '{d['model_char']}' does not match claimed model '{model}'")
+                issues.append(f"VIN model code '{got}' does not match claimed model '{model}'")
         if issues:
             out.append(self._res("V2", "FAIL", "; ".join(issues)))
         elif not model_verified:

@@ -1,5 +1,5 @@
 {
-  "note": "VIN reference tables for the decode check. WMI and model-year are standardized (ISO 3779). model_codes is manufacturer-specific and intentionally left empty — fill it from the official Tata VIN decoder if you want the VIN model code cross-checked automatically; otherwise the check reports the raw model code and asks for manual verification.",
+  "note": "VIN reference tables for the decode check. WMI and model-year are standardized (ISO 3779). model_codes maps a schedule key to that model's VIN VDS code(s) (positions 4-8), e.g. {\"nexon_ice_2022\": [\"6112A\"]}. It is intentionally empty: fill it ONLY from the official Tata VIN decoder. Position-4 alone does not reliably distinguish models (both Nexon and Safari examples start MAT6...), and a wrong map would corrupt the V2 check, so until official data is supplied the check reports the raw VDS and asks for manual verification.",
   "wmi": {
     "MAT": "Tata Motors — Passenger Vehicles",
     "MB1": "Tata Motors — Commercial",

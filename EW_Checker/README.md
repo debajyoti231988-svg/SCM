@@ -48,21 +48,21 @@ service-history file (PDF / CSV / Excel), and it shows the point-wise verdict + 
 Excel report.
 
 ```powershell
-$py = "python"
-& $py ".\EW_Checker\webapp\server.py"
+$py = "C:\Users\debaj\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe"
+& $py "C:\Users\debaj\OneDrive\Desktop\Warranty Policy\EW_Checker\webapp\server.py"
 ```
 
 Then open **http://127.0.0.1:8800** in the browser.
 
 - Vehicle age is calculated as **claim date − delivery date** (calendar months).
 - EW window can be typed from CRMDMS, or auto-calculated from delivery date + OEM years + EW years.
-- PDF service history is auto-read best-effort; Review the parsed data against the service record.
+- PDF service history is auto-read best-effort; CSV/Excel is fully reliable.
 
 ## How to run a claim (command line)
 
 ```powershell
-$py = "python"
-$base = ".\EW_Checker"
+$py = "C:\Users\debaj\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe"
+$base = "C:\Users\debaj\OneDrive\Desktop\Warranty Policy"
 
 # 1) (one time) create the blank input template
 & $py "$base\EW_Checker\engine\make_template.py"
@@ -115,7 +115,10 @@ timing kit/FEAD/spark plugs/etc.) with their `km`/`months`. To add a model, run
 `extract_schedules.py` (it dumps each manual's schedule pages into `schedules/raw/`), read
 the table, and add a `models.<key>` entry following the Nexon example.
 
-> **Status note:** the engine, rules, and Nexon (ICE) schedule are complete and tested
-> end-to-end. Remaining model schedules are being encoded from `schedules/raw/`.
-
-Source manuals and extracted pages are kept in the authorized dealer library. The encoded schedules are included here.
+> **Status note:** the engine and rules are tested; all 20 model schedules load and run
+> end-to-end, and model labels (e.g. "Altroz", "Nexon EV") auto-resolve to schedule keys.
+> Run `python engine/validate_all_models.py` to re-check all models. The Nexon (ICE) schedule
+> is the reference example; the other 19 are encoded from `schedules/raw/` but have not been
+> value-audited line-by-line against the source manuals, so for any borderline decision
+> confirm the item against the applicable owner manual (`schedules.json` is a convenience
+> index, not full authority).
