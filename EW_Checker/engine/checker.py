@@ -187,8 +187,67 @@ class Checker:
         self.parts = load_json(os.path.join(ROOT, "config", "parts_coverage.json"))
 
     # ---------- helpers ----------
+    @staticmethod
+    def _label_base(label):
+        """'Nexon (ICE — Petrol & Diesel)' -> 'nexon'; 'Nexon EV' -> 'nexon ev'."""
+        low = (label or "").lower().strip()
+        for sep in ("(", "—", "–", "-"):
+            i = low.find(sep)
+            if i != -1:
+                low = low[:i]
+        return low.strip()
+
+    def _candidates(self, model):
+        """Schedule keys whose human label base-name matches the given model string."""
+        sched = self.schedules
+        low = str(model or "").strip().lower()
+        if not low:
+            return []
+        for key in sched:
+            if key.lower() == low:
+                return [key]
+        for key, v in sched.items():
+            if (v.get("label") or "").strip().lower() == low:
+                return [key]
+        target = self._label_base(low)
+        if not target:
+            return []
+        cands = []
+        for key, v in sched.items():
+            base = self._label_base(v.get("label"))
+            if base == target or base.startswith(target + " "):
+                cands.append(key)
+        return cands
+
+    def resolve_model(self, model, fuel_type=None):
+        """Map a model key or human label ('Altroz', 'Nexon EV') to a schedule key.
+
+        Uses fuel_type to disambiguate variants (e.g. 'Harrier' + 'diesel' ->
+        harrier_ice_diesel). Returns the canonical key, or None when unmatched or
+        ambiguous without a usable fuel_type.
+        """
+        cands = self._candidates(model)
+        if not cands:
+            return None
+        if len(cands) == 1:
+            return cands[0]
+        fuel = (fuel_type or "").strip().lower()
+        if fuel:
+            for key in cands:
+                fuels = [f.lower() for f in self.schedules[key].get("fuel", [])]
+                if fuel in fuels:
+                    return key
+        return None
+
     def _sched(self, claim):
-        return self.schedules.get(claim.get("model"))
+        resolved = self.resolve_model(claim.get("model"), claim.get("fuel_type"))
+        return self.schedules.get(resolved) if resolved else None
+
+    def _model_hint(self, model):
+        cands = self._candidates(model)
+        if cands:
+            return "did you mean one of: " + ", ".join(sorted(cands)) + "?"
+        return "valid keys: " + ", ".join(sorted(self.schedules))
 
     def _res(self, rid, status, reason, evidence=None):
         r = next(x for x in self.rules if x["id"] == rid)
@@ -312,6 +371,9 @@ class Checker:
 
     def run(self, claim, history, docs=None):
         docs = docs or []
+        resolved = self.resolve_model(claim.get("model"), claim.get("fuel_type"))
+        if resolved:
+            claim["model"] = resolved
         self._devs = self._detect_deviations(claim, history)
         results = []
         for fn in [self.v_check, self.a_check, self.b_check, self.c_check, self.d_check, self.m_check]:
@@ -477,7 +539,7 @@ class Checker:
     def _b2(self, claim, history):
         s = self._sched(claim)
         if not s:
-            return self._res("B2", "MISSING", f"no schedule loaded for model '{claim.get('model')}'")
+            return self._res("B2", "MISSING", f"no schedule loaded for model '{claim.get('model')}' — {self._model_hint(claim.get('model'))}")
         cd = parse_date(claim.get("claim_date")); ckm = _num(claim.get("claim_odometer_km"))
         dd = parse_date(claim.get("delivery_date"))
         if not (cd and ckm is not None and dd):
@@ -505,7 +567,7 @@ class Checker:
             fuel = (claim.get("fuel_type") or "").lower()
             if fuel == "ev" or (s and "ev" in s.get("fuel", [])):
                 return self._res("B3", "N_A", f"EV model '{claim.get('model')}' — no engine oil-change schedule")
-            return self._res("B3", "MISSING", f"no oil-change interval for model '{claim.get('model')}'")
+            return self._res("B3", "MISSING", f"no oil-change interval for model '{claim.get('model')}' — {self._model_hint(claim.get('model'))}")
         cd = parse_date(claim.get("claim_date")); ckm = _num(claim.get("claim_odometer_km"))
         dd = parse_date(claim.get("delivery_date"))
         if not (cd and ckm is not None and dd):
@@ -526,7 +588,7 @@ class Checker:
     def _b4(self, claim, history):
         s = self._sched(claim)
         if not s:
-            return self._res("B4", "MISSING", f"no schedule for model '{claim.get('model')}'")
+            return self._res("B4", "MISSING", f"no schedule for model '{claim.get('model')}' — {self._model_hint(claim.get('model'))}")
         devs = [d for d in getattr(self, "_devs", []) if d["type"] not in ("service gap", "oil change")]
         if devs:
             details = "; ".join(fmt_dev(d) for d in devs[:4]) + ("…" if len(devs) > 4 else "")
