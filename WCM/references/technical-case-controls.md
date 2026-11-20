@@ -30,3 +30,9 @@ For a case with a material open decision, give the user a compact handoff with *
 When the user returns with findings, attribute and date them, compare with the prior conclusion, and state what changed. Reconcile affected part numbers, scope, labour, rates, estimate, DIR and recommendation together. Clearly identify any superseded draft. Track the actual outcome in the case record when evidenced. Keep the applicable repair method, claim eligibility and authorization decisions separate.
 
 For a prepared case email, use the latest verified job card and Workshop findings to align the complaint, confirmed findings, proposed repair, and approval status across the email, DIR, and estimate. Where DCA gearbox calibration matters and the evidence is incomplete, record **Calibration status pending Workshop confirmation** in the relevant case documents. Ask Workshop to confirm the result under the applicable Tata procedure and record the source and date when it is received.
+
+### DCA startup noise inspection handoff
+
+Technical Support requested a PSM and dual-mass flywheel (DMF) inspection on 20 November 2026. Workshop plans to remove the DCA on **21 November 2026**, inspect both components for abnormal wear, damage, or looseness using the supplied DMF play reference video, and share clear photos and findings with Technical Support in the existing email thread.
+
+The inspection and submission of findings are pending. The DCA replacement decision remains open for review after the findings are received.
