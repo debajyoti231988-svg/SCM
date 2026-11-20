@@ -100,10 +100,13 @@ Status: `user-provided/pending verification`. Received in chat on **2 November 2
 
 ## Verified Content, Current Effective Status Unconfirmed
 
-### Aggregate replacement thresholds — Important Circular List
+### Aggregate replacement thresholds — SB190DZ
 
-- The undated CRMDMS list states: bare engine and complete mechanical/AMT transaxle may be replaced below 10,000 km; half block below 20,000 km. Beyond those distances, repair the affected parts unless deviation approval is obtained before claim registration/submission.
-- The list references SB190DZ but the actual SB190DZ bulletin is not in the supplied folder. Treat these thresholds as verified extracted content but confirm current applicability before approving an aggregate replacement.
+The original *SB190DZ Revised Guidelines for Aggregate replacements under Warranty*, revised Clause 7.2, was circulated in the April 2024 internal training and forwarded again on 25 July 2025. The scan has a blank issue date. Confirm current applicability against the latest Tata guidance for the vehicle and aggregate.
+
+- For a gearbox or transaxle other than C549 with a major defect requiring stripping, the matrix calls for assembly replacement below 10,000 km and affected-parts replacement above 10,000 km. C549 has its own parts-level row. The AMT row lists unit or lower-level parts replacement for a major defect and leaves the kilometre column blank.
+- For an engine other than Quadra/Safire, the matrix lists bare-engine replacement below 10,000 km for a qualifying major defect requiring stripping. For qualifying block, piston, liner, or crankshaft damage, it lists a short block or reconditioned engine below 20,000 km based on extent of damage and a reconditioned engine above 20,000 km.
+- Clause 7.2 requires prior intimation through CRM/DMS Authorization for listed aggregate replacements and prior Tata consent for cases outside the matrix. Confirm vehicle-specific repair scope and authorization before applying this guidance to a DCA or DMF replacement.
 
 ## Historical References
 

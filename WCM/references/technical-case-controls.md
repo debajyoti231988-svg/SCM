@@ -36,3 +36,5 @@ For a prepared case email, use the latest verified job card and Workshop finding
 Technical Support requested a PSM and dual-mass flywheel (DMF) inspection on 20 November 2026. Workshop plans to remove the DCA on **21 November 2026**, inspect both components for abnormal wear, damage, or looseness using the supplied DMF play reference video, and share clear photos and findings with Technical Support in the existing email thread.
 
 The inspection and submission of findings are pending. The DCA replacement decision remains open for review after the findings are received.
+
+At follow-up, record any oil accumulation and its location, the leak source if established, the PSM condition, and the DMF play measurement or visible damage. Use the documented findings to confirm the repair scope and refer to the [aggregate replacement guidance](current-crmdms-circulars.md#aggregate-replacement-thresholds--sb190dz). A comparable technical reply referred the proposed DMF replacement to the CCM and RTSM. Confirm the approval route for this case before finalising the DIR and estimate.
