@@ -17,6 +17,12 @@ Apply to uncertain technical decisions, substantial or irreversible repairs, and
 
 - Use the [manual specification lookup](manual-specification-lookup.md) to establish the exact variant, applicable procedure, fluid and operation. Distinguish capacity, drain-and-refill and top-up. If a table quantity has unclear scope or sources conflict, show the source and the ambiguity. Workshop confirms the applicable service procedure, quantity and actual work. Record its confirmation or keep the figure pending in the case output. Request a result from Workshop through the user rather than asking the user to perform a measurement.
 
+## Check the latest case correspondence
+
+1. Start with any known job-card number, THD reference, or VIN. With only a topic, search recent Gmail subjects using the case terms and their variants, such as `DCA`, `DCT`, and `gearbox`. Include Inbox and Sent. Check Drafts as well when the user refers to a prepared email. Broaden to message text if the subject search misses.
+2. Read the matching conversation from the original request through the latest reply. Verify the vehicle or case reference, and search that reference for follow-ups in other threads. If access is unavailable or several cases still fit, state what was checked and ask for the subject, case reference, or message link.
+3. Lead with what changed, who reported or requested it, and when. State the Workshop action and evidence requested, any decision still open, and link to the original request and the latest substantive reply. When updating the authorized case record, retain those references with the dated finding and decision status.
+
 ## Close the loop on new evidence
 
 For a case with a material open decision, give the user a compact handoff with **finding and source**, **current recommendation or conditional option**, **decision still open**, and **next check and owner**. Continue the independent warranty, service-history and paperwork checks while that specific decision is pending. Give the user the precise question to carry to the team.
