@@ -20,7 +20,7 @@ Prefer the latest applicable effective policy when project documents conflict; n
 3. If standard warranty is active, decide the component claim under standard warranty and stop the EW branch.
 4. If standard warranty has expired by time or kilometre, obtain vehicle-specific EW proof: policy number, product/plan, start date, end date, and kilometre limit. EW ordinarily begins in continuity after standard warranty expires.
 5. Confirm the vehicle is inside both the EW time and kilometre limits on the complaint/job-card date. Do not infer EW purchase from a general brochure, rate sheet, or policy document.
-6. Review the complete service history. Compare every scheduled oil-change service with the applicable owner-manual schedule. The current EW terms allow at most one month or 1,000 km deviation unless a documented approval applies. Record missing services, deviations, and supporting job cards/invoices.
+6. Review the complete service history. Compare every scheduled oil-change service with the applicable owner-manual schedule. The current EW terms allow at most one month or 1,000 km deviation unless a documented approval applies. Check the relevant job-card and invoice parts lines for engine oil and oil-filter replacement, including the contents of any service kit. A scheduled-service label alone does not establish which items were replaced. Record the last evidenced replacement for each applicable item with date and odometer. Show the elapsed time and distance against the applicable schedule, identify gaps in the available records, and assess whether the deviation is related to the diagnosed failure.
 7. Classify the visit:
    - `Routine maintenance only`: oil, filters, fluids, lubricants, adjustments, and other scheduled-service items are normally excluded from EW. The correct verdict is that EW may be active, but the oil-change service itself is not covered.
    - `Maintenance plus reported/discovered failure`: assess the failed component separately. A covered manufacturing/material failure can be eligible even though it was found during an oil-change visit.
@@ -76,6 +76,12 @@ Never invent DIR, THD, CLT, job-card, current-odometer, diagnostic, part-side, o
 - For third-party work, attach the vendor invoice. Claim the taxable amount before GST as directed by the EW guideline and reconcile it with the estimate.
 - SU978DZ requires scrapping replaced parts and uploading GPS-enabled scrap images for all EW claims. The earlier Rs. 15,000-only scrap trigger is superseded. Retain the supporting scrap report for audit.
 - Enter the accepted claim through the EW route in CRM DMS. Where those fields remain current, use billing type `EXTDWARRANTY` and the prescribed Premium rate type. Do not submit it as a standard-warranty or goodwill claim.
+
+## First EW intimation
+
+For the initial dealer intimation, use the authorized EW intimation format and keep the email brief. Summarise the complaint, failure date and odometer, Workshop findings, any evidenced root cause, affected part, maintenance deviation, accident history where relevant, and estimated claim value. Include a short service-history table and a repair estimate summary. Mark any finding or decision still pending.
+
+Attach the completed EW intimation form, the separate Excel DIR, and the supporting service history. Before sending, check every worksheet in each workbook for leftover sample or previous-vehicle entries. Reconcile the vehicle identifiers, sale date, complaint and job-card dates, failure and current odometers, part details, tax rate, and claim total across the email and attachments. Use the full recommendation below when requested for technical review or approval.
 
 ## EW recommendation email
 

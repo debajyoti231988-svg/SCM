@@ -31,10 +31,8 @@ When the user returns with findings, attribute and date them, compare with the p
 
 For a prepared case email, use the latest verified job card and Workshop findings to align the complaint, confirmed findings, proposed repair, and approval status across the email, DIR, and estimate. Where DCA gearbox calibration matters and the evidence is incomplete, record **Calibration status pending Workshop confirmation** in the relevant case documents. Ask Workshop to confirm the result under the applicable Tata procedure and record the source and date when it is received.
 
-### DCA startup noise inspection handoff
+### DCA startup noise follow-up
 
-Technical Support requested a PSM and dual-mass flywheel (DMF) inspection on 20 November 2026. Workshop plans to remove the DCA on **21 November 2026**, inspect both components for abnormal wear, damage, or looseness using the supplied DMF play reference video, and share clear photos and findings with Technical Support in the existing email thread.
-
-The inspection and submission of findings are pending. The DCA replacement decision remains open for review after the findings are received.
-
-At follow-up, record any oil accumulation and its location, the leak source if established, the PSM condition, and the DMF play measurement or visible damage. Use the documented findings to confirm the repair scope and refer to the [aggregate replacement guidance](current-crmdms-circulars.md#aggregate-replacement-thresholds--sb190dz). A comparable technical reply referred the proposed DMF replacement to the CCM and RTSM. Confirm the approval route for this case before finalising the DIR and estimate.
+1. Summarise the conditions that reproduce the noise and any work already completed. If the noise persists after flashing, record the post-flash result and any EMS or DCT fault codes. If the scan shows no codes, record that result alongside the physical findings.
+2. Follow the applicable Tata procedure and Technical Support's inspection instructions. Record who checked the PSM and dual-mass flywheel (DMF), what they observed, and whether play was measured or reported qualitatively. Record the measured value, units, method and applicable limit when available. Note visible wear or damage, oil accumulation and location, and any established leak source. Include clear photos or video when requested.
+3. Send findings through the authorized case correspondence when instructed. Ask Technical Support to confirm the repair scope, including whether the DMF alone requires replacement, whether further PSM checks are needed, or whether complete DCA replacement is indicated. Keep the recommendation and approval status open until evidenced. Verify the applicable [aggregate replacement authorization](current-crmdms-circulars.md#aggregate-replacement-thresholds--sb190dz) before finalising the DIR and estimate.
